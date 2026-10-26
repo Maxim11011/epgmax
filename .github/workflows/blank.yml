@@ -6,9 +6,9 @@ on:
   # Triggers the workflow on push or pull request events but only for the "main" branch
   pull_request:
     branches: [ "main" ]
-  schedule:
+  # schedule:
    # - cron: '11 2,10,16 * * *'  # run 2:10, 10:10, 16:10 GMT every day of week
-    - cron: '03 9 * * 1'  # run 9:03 GMT on Mondays only(1)
+   # - cron: '03 9 * * 1'  # run 9:03 GMT on Mondays only(1)
    # - cron: '40 16 * * 0'  # run 16:40 GMT on Sundays only(0)
 
   # Allows you to run this workflow manually from the Actions tab
