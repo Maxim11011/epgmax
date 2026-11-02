@@ -19,7 +19,9 @@ https://epg.iptvx.one/api/id/pink-ero-3-rs.json
 https://epg.iptvx.one/api/id/pink-ero-4-rs.json
 https://epg.iptvx.one/api/id/fauna.json
 https://epg.iptvx.one/api/id/rossia1-pl1.json
+https://epg.iptvx.one/api/id/rossia1-pl2.json
 https://epg.iptvx.one/api/id/rossia1-pl3.json
+https://epg.iptvx.one/api/id/rossia1-pl4.json
 https://epg.iptvx.one/api/id/rossia1-pl5.json
 https://epg.iptvx.one/api/id/rossia1-pl6.json
 https://epg.iptvx.one/api/id/rossia1-pl7.json
