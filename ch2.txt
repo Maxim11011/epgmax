@@ -1,12 +1,12 @@
-https://epg.iptvx.one/api/id/1-2.json
-https://epg.iptvx.one/api/id/5kanal-ua.json
-https://epg.iptvx.one/api/id/apostrof.json
+https://epgx.net/x/tys4bcg/api/id/1-2.json
+https://epgx.net/x/tys4bcg/api/id/5kanal-ua.json
+https://epgx.net/x/tys4bcg/api/id/apostrof.json
 https://epg.iptvx.one/api/id/cinema1-md.json
 https://epg.iptvx.one/api/id/duo7ee.json
 https://epg.iptvx.one/api/id/filmzone-ee.json
 https://epg.iptvx.one/api/id/horrortv.json
-https://epg.iptvx.one/api/id/kino7-ee.json
-https://epg.iptvx.one/api/id/liuks.json
+https://epgx.net/x/tys4bcg/api/id/kino7-ee.json
+https://epgx.net/x/tys4bcg/api/id/liuks.json
 https://epg.iptvx.one/api/id/mooz-dance-ro.json
 https://epg.iptvx.one/api/id/nashe-lubimoe-kino-ua.json
 https://epg.iptvx.one/api/id/no_epg_xxx.json
