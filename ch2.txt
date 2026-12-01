@@ -24,8 +24,8 @@
 /rossia1-pl7.json
 /rossia1-pl8.json
 /rossia1-pl9.json
-/sony-enter.json
-/sony-turbo-baltic.json
+/duo-crime-lt.json
+/duo-comedy-lt.json
 /super-baltic.json
 /tnt-bravo-moldova.json
 /tv3-by.json
