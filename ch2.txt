@@ -17,6 +17,8 @@
 /pink-ero-2-rs.json
 /pink-ero-3-rs.json
 /pink-ero-4-rs.json
+/rossia1-pl1.json
+/rossia1-pl2.json
 /rossia1-pl3.json
 /rossia1-pl4.json
 /rossia1-pl5.json
